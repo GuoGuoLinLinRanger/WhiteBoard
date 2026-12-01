@@ -48,4 +48,4 @@ export function PriceChart({ data }: { data: PricePoint[] }) {
     </div>
   );
 }
-// last build 2026-11-21T19:53:30Z
+// last build 2026-12-01T03:27:29Z
