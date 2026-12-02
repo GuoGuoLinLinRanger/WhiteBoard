@@ -64,4 +64,4 @@ function AccordionContent({
 }
 
 export { Accordion, AccordionItem, AccordionTrigger, AccordionContent }
-// last build 2026-11-21T19:53:30Z
+// last build 2026-12-02T11:30:01Z
