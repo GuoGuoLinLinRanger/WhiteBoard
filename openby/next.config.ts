@@ -19,4 +19,4 @@ const nextConfig: NextConfig = {
 };
 
 export default nextConfig;
-// last build 2026-11-27T21:46:07Z
+// last build 2026-12-03T15:29:43Z
