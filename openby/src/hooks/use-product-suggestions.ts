@@ -49,4 +49,4 @@ export function useProductSuggestions(query: string) {
 
   return { suggestions, isLoading };
 }
-// last build 2026-11-22T20:05:19Z
+// last build 2026-12-03T15:29:43Z
