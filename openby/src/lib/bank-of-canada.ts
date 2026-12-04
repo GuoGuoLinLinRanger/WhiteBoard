@@ -102,4 +102,4 @@ export async function getCanadaInflationData(): Promise<CanadaInflationResult> {
     };
   }
 }
-// last build 2026-11-17T21:27:44Z
+// last build 2026-12-04T21:18:13Z
