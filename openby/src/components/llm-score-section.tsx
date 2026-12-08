@@ -105,4 +105,4 @@ export function LLMScoreSection({ id, openai, gemini, claude }: LLMScoreSectionP
     </section>
   );
 }
-// last build 2026-12-04T21:18:13Z
+// last build 2026-12-08T02:43:36Z
