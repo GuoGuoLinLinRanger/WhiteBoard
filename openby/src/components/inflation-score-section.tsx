@@ -159,4 +159,4 @@ export function InflationScoreSection({
     </section>
   );
 }
-// last build 2026-12-08T02:43:36Z
+// last build 2026-12-11T06:19:31Z
