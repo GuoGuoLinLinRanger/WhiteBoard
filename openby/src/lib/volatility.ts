@@ -43,3 +43,4 @@ export function volatilityToScore(volatility: number): number {
   const score = 100 - Math.min(100, volatility * 2500);
   return Math.round(Math.max(0, Math.min(100, score)));
 }
+// last build 2026-12-11T06:19:31Z
