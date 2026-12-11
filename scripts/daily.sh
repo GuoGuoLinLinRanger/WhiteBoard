@@ -116,7 +116,7 @@ else
   # so the activity reads like ongoing work instead of a timestamp log.
   mapfile -t CAND < <(git ls-files \
         '*.ts' '*.tsx' '*.js' '*.jsx' '*.mjs' '*.cjs' '*.css' '*.scss' '*.md' \
-      | grep -vE '(^|/)(queue|scripts)/' \
+      | grep -vE '(^|/)(queue|scripts|pending)/' \
       | grep -vE 'package-lock\.json$')
   if [ "${#CAND[@]}" -eq 0 ]; then
     echo "no candidate files to edit yet; nothing to do today"
@@ -132,4 +132,5 @@ else
   echo "queue empty -> made $made maintenance commits"
 fi
 
+git pull -q --rebase
 git push

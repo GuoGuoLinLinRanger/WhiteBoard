@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: home-repo-bot
+  cancel-in-progress: false
+
 jobs:
   commit:
     runs-on: ubuntu-latest

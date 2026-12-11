@@ -1,0 +1,30 @@
+name: Release pending commit
+
+on:
+  schedule:
+    # One saved commit every 6 hours (00:30, 06:30, 12:30, 18:30 UTC).
+    # Change the interval here, e.g. "30 */3 * * *" = every 3 hours.
+    - cron: "30 */6 * * *"
+  workflow_dispatch: {}   # release the next one now from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: home-repo-bot     # never runs at the same time as the daily bot
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Release the oldest pending commit
+        env:
+          GIT_AUTHOR_NAME: GuoGuoLinLinRanger
+          GIT_AUTHOR_EMAIL: simontong2016@gmail.com
+          GIT_COMMITTER_NAME: GuoGuoLinLinRanger
+          GIT_COMMITTER_EMAIL: simontong2016@gmail.com
+        run: bash scripts/release-pending.sh
