@@ -19,4 +19,4 @@ export const PRODUCT_QA_MODEL_LOGOS: Record<ProductQAModelKey, string> = {
   gemini: "/gemini-logo.png",
   claude: "/claude-logo.png",
 };
-// last build 2026-12-08T23:52:22Z
+// last build 2026-12-12T06:17:53Z
