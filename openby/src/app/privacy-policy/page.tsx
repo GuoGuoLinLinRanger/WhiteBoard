@@ -297,4 +297,4 @@ export default function PrivacyPolicyPage() {
     </div>
   );
 }
-// last build 2026-12-08T02:43:36Z
+// last build 2026-12-14T04:04:19Z
