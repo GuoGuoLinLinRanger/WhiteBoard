@@ -31,4 +31,4 @@ export async function searchProductImage(
   const url = data.photos?.[0]?.src?.large ?? data.photos?.[0]?.src?.medium ?? data.photos?.[0]?.src?.original ?? null;
   return url ?? null;
 }
-// last build 2026-12-14T04:04:19Z
+// last build 2026-12-16T06:16:01Z
