@@ -221,4 +221,4 @@ export function IndexBreakdownTable({ breakdown, totalScore, calculatingSection 
     </div>
   );
 }
-// last build 2026-12-17T18:10:22Z
+// last build 2026-12-20T17:34:41Z
