@@ -125,4 +125,4 @@ export function BuySpectrum({ score, label = "Buy Now Score", explanation }: Buy
     </div>
   );
 }
-// last build 2026-12-20T17:34:41Z
+// last build 2026-12-21T21:24:03Z
