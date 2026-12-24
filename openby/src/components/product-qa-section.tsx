@@ -241,4 +241,4 @@ export function ProductQASection({ productTitle, productDescription }: ProductQA
     </section>
   );
 }
-// last build 2026-12-22T19:46:14Z
+// last build 2026-12-24T19:20:37Z
