@@ -397,4 +397,4 @@ export async function getGoogleTrendsData(
     keywordUsed: keywords.length > 0 ? keywords[0] : undefined,
   };
 }
-// last build 2026-12-20T17:34:41Z
+// last build 2026-12-24T19:20:37Z
