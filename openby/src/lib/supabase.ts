@@ -13,4 +13,4 @@ export function getSupabaseAdmin(): SupabaseClient {
   }
   return supabase;
 }
-// last build 2026-12-20T17:34:41Z
+// last build 2026-12-27T18:19:02Z
