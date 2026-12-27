@@ -196,4 +196,4 @@ export function SearchFilters({ query }: { query: string }) {
     </aside>
   );
 }
-// last build 2026-12-26T17:53:49Z
+// last build 2026-12-27T18:19:02Z
