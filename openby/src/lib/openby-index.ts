@@ -121,4 +121,4 @@ export function calculateOpenByIndex(breakdown: IndexBreakdown[]): number {
   const total = breakdown.reduce((sum, b) => sum + b.weightedScore, 0);
   return Math.round(Math.min(100, Math.max(0, total)));
 }
-// last build 2026-12-16T06:16:01Z
+// last build 2026-12-29T20:34:44Z
