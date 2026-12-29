@@ -305,3 +305,4 @@ export function computeSocialPresenceScore(data: {
   const raw = forumScore + queryScore + trendScore;
   return Math.round(Math.min(100, Math.max(0, raw)));
 }
+// last build 2026-12-29T20:34:44Z
