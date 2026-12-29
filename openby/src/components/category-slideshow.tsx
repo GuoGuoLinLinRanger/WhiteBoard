@@ -120,4 +120,4 @@ export function CategorySlideshow({ categories }: { categories: Category[] }) {
     </div>
   );
 }
-// last build 2026-12-25T19:09:19Z
+// last build 2026-12-29T20:34:44Z
