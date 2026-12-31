@@ -84,4 +84,4 @@ export const CATEGORIES = [
       "Smart TVs and displays. From compact to home theater setups.",
   },
 ] as const;
-// last build 2026-12-22T19:46:14Z
+// last build 2026-12-31T20:21:23Z
