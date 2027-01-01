@@ -127,4 +127,4 @@ export function computeMovingAverageAnalysis(
     dataPoints: dataWithMA,
   };
 }
-// last build 2026-12-02T11:30:01Z
+// last build 2027-01-01T20:38:10Z
