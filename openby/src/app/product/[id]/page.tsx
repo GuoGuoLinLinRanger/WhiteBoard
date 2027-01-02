@@ -16,4 +16,4 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
   return <ProductPageContent product={product} />;
 }
-// last build 2026-12-24T19:20:37Z
+// last build 2027-01-02T18:49:15Z
